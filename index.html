@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌳 Aventura no Parque!</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-storage-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="Árvore Sorridente">
+            <h1>Aventura Verde 🎈</h1>
+        </div>
+        <nav>
+            <a href="#home">🏠 Início</a>
+            <a href="#trilhas">🌳 Nossas Amigas</a>
+            <a href="#quiz">🧠 Jogo Divertido</a>
+            <a href="#contato">💌 Fale Conosco</a>
+            <a href="admin.html" class="btn-admin">🚧 Admin</a>
+        </nav>
+    </header>
+
+    <section id="home" class="banner">
+        <h2>🎉 Olá, Explorador(a)!</h2>
+        <p>Vamos desvendar os segredos da natureza e conhecer as árvores gigantes do nosso parque!</p>
+        <a href="#trilhas" class="btn">🔎 Quero Conhecer!</a>
+    </section>
+
+    <section id="trilhas" class="trilhas">
+        <h2>✨ Conheça Nossas Amigas Árvores</h2>
+        <p class="sub-text">Clique nos cartões para ver os detalhes e encontrar o Código Secreto na trilha! 🧐</p>
+        <div class="arvores-container" id="arvoresContainer">
+            </div>
+    </section>
+
+    <section id="quiz" class="quiz">
+        <h2>🎮 Hora do Jogo!</h2>
+        <p>Aprendeu sobre as árvores? Clique no botão para fazer um Quiz super divertido!</p>
+        <a href="#" class="btn-quiz">Começar o Quiz!</a>
+    </section>
+
+    <footer>
+        <p>💚 Projeto Educação Ambiental &copy; 2025 - Cuidar da Natureza é Legal!</p>
+    </footer>
+</body>
+</html>

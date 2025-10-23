@@ -1,0 +1,312 @@
+/* Reset e Fontes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Baloo 2 é perfeita: arredondada e divertida */
+    font-family: 'Baloo 2', cursive; 
+}
+
+body {
+    background-color: #F8F9FB; /* Fundo Creme/Azul Claro */
+    color: #4CAF50; /* Verde Principal */
+    font-weight: 700; /* Deixa a fonte mais forte */
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: linear-gradient(90deg, #FFD700, #FFA500); /* Amarelo e Laranja VIBRANTES */
+    border-bottom: 8px solid #FF6347; /* Vermelho Tomate Forte */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+header .logo img {
+    height: 60px; /* Logo maior */
+    filter: drop-shadow(2px 2px 2px rgba(0, 0, 0, 0.2));
+}
+
+header h1 {
+    font-size: 32px; /* Título maior */
+    color: #FF6347;
+    text-shadow: 2px 2px #FFFFFF; /* Efeito de contorno */
+}
+
+header nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #FF6347;
+    font-weight: 800; /* Mais forte */
+    font-size: 20px; /* Links maiores */
+    transition: transform 0.2s, color 0.2s;
+}
+
+header nav a:hover {
+    transform: scale(1.15) rotate(2deg); /* Efeito "pula-pula" */
+    color: #4CAF50;
+}
+
+header nav .btn-admin {
+    background-color: #8A2BE2; /* Roxo para destacar a área de Admin */
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px; /* Mais arredondado */
+    font-size: 16px;
+    border: 3px solid #6A5ACD;
+}
+
+/* Banner */
+.banner {
+    /* Mantive o background, mas o foco é nos elementos de cor */
+    /* Você precisará de uma imagem de banner com um fundo claro para combinar */
+    background: url("images/banner.jpg") center/cover no-repeat;
+    background-color: #90EE90; /* Verde Claro de fallback */
+    color: #008000;
+    text-align: center;
+    padding: 120px 20px; /* Mais espaço */
+    border-bottom: 5px dashed #FFD700;
+}
+
+.banner h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #FF6347;
+    text-shadow: 2px 2px #FFFFFF;
+}
+
+.banner p {
+    font-size: 24px;
+    color: #008000;
+}
+
+.banner .btn {
+    background-color: #FF6347; /* Botão principal vermelho */
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px; /* Super arredondado */
+    font-size: 22px;
+    font-weight: 800;
+    display: inline-block;
+    margin-top: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+    border: 4px solid #F08080;
+    box-shadow: 0 5px 0 0 #F08080; /* Efeito 3D */
+}
+
+.banner .btn:hover {
+    background-color: #F08080;
+    transform: translateY(3px); /* Efeito de clique */
+    box-shadow: 0 2px 0 0 #F08080;
+}
+
+/* Trilhas (Seção Principal) */
+.trilhas {
+    background-color: #FFFFFF; /* Fundo branco para destaque */
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.trilhas h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: #4CAF50;
+    text-shadow: 1px 1px #90EE90;
+}
+
+.sub-text {
+    font-size: 20px;
+    margin-bottom: 40px;
+    color: #008000;
+}
+
+/* Cards de Árvores */
+.arvores-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.arvore-card {
+    background-color: #FFFACD; /* Amarelo bebê */
+    width: 280px; /* Cards maiores */
+    border-radius: 25px; /* Mais arredondado */
+    border: 5px solid #FFD700; /* Borda Amarela */
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.arvore-card:hover {
+    transform: scale(1.08) rotate(1deg); /* Efeito mais dramático */
+    box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+}
+
+.arvore-card img {
+    width: 100%;
+    height: 200px; /* Altura fixa para uniformidade */
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #FF6347; /* Borda interna vermelha */
+}
+
+.arvore-card h3 {
+    margin: 15px 0;
+    color: #FF6347;
+    font-size: 26px;
+    text-shadow: 1px 1px #FFF;
+}
+
+.arvore-card p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.arvore-card a {
+    background-color: #4CAF50; /* Link Verde */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 800;
+    display: inline-block;
+    transition: background-color 0.2s;
+    border: 3px solid #388E3C;
+}
+
+.arvore-card a:hover {
+    background-color: #388E3C;
+}
+
+/* Seção Quiz */
+.quiz {
+    background-color: #ADD8E6; /* Azul Claro para diversão */
+    padding: 60px 20px;
+    text-align: center;
+    border-top: 5px dashed #FF6347;
+    border-bottom: 5px dashed #FF6347;
+}
+
+.quiz h2 {
+    font-size: 38px;
+    color: #8A2BE2; /* Roxo */
+    margin-bottom: 15px;
+}
+
+.quiz p {
+    font-size: 22px;
+    color: #4B0082;
+    margin-bottom: 30px;
+}
+
+.btn-quiz {
+    background-color: #FFD700; /* Amarelo Ouro */
+    color: #FF6347;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 24px;
+    font-weight: 800;
+    display: inline-block;
+    text-decoration: none;
+    transition: 0.3s;
+    border: 4px solid #FFA500;
+    box-shadow: 0 5px 0 0 #FFA500;
+}
+
+.btn-quiz:hover {
+    background-color: #FFA500;
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 0 #FFA500;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(90deg, #90EE90, #4CAF50); /* Tons de Verde Suave */
+    color: #008000;
+    text-align: center;
+    padding: 25px;
+    margin-top: 0;
+    font-weight: 800;
+    font-size: 18px;
+    border-top: 5px solid #FFD700;
+}
+
+/* ADMIN PAGE STYLES */
+.admin-section {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #F8F9FB;
+    border-radius: 15px;
+    border: 3px solid #8A2BE2;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.admin-section h2 {
+    color: #8A2BE2;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+#formArvore input, #formArvore textarea, #formArvore button {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 2px solid #ADD8E6;
+    font-size: 18px;
+}
+
+#formArvore button {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 3px solid #388E3C;
+}
+
+#formArvore button:hover {
+    background-color: #388E3C;
+}
+
+/* Responsividade */
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 15px;
+    }
+    header nav {
+        margin-top: 15px;
+    }
+    header nav a {
+        font-size: 18px;
+        margin: 5px;
+    }
+    .banner h2 {
+        font-size: 30px;
+    }
+    .banner p {
+        font-size: 20px;
+    }
+    .arvores-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .arvore-card {
+        width: 90%;
+    }
+}
